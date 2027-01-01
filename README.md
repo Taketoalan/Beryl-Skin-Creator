@@ -1,5 +1,7 @@
 # Beryl Player Skin Creator
 
+![ico](/icon/beryl_icon.png)
+
 Editor de skins `.sck` para Beryl Player, escrito en C con GTK3.
 
 **Versión:** 1.0.0
@@ -11,6 +13,11 @@ Editor de skins `.sck` para Beryl Player, escrito en C con GTK3.
 - Vista previa en vivo (es una aproximación al aspecto del reproductor).
 - Aviso antes de descartar cambios sin guardar.
 - Conserva las claves que no reconoce al volver a guardar.
+
+## Imágenes del Programa
+
+![img](Img/img1.png)
+![img](Img/img2.png)
 
 ## Requisitos
 
